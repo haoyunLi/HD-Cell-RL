@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "patches": [
+    {
+      "id": "e2-1",
+      "group": "e2",
+      "file": "e2-1.bin",
+      "bins": 15832,
+      "cells": 1257,
+      "size": 4417055,
+      "added": 51,
+      "swapped": 7
+    },
+    {
+      "id": "e2-2",
+      "group": "e2",
+      "file": "e2-2.bin",
+      "bins": 9442,
+      "cells": 507,
+      "size": 717081,
+      "added": 5,
+      "swapped": 1
+    },
+    {
+      "id": "e2-3",
+      "group": "e2",
+      "file": "e2-3.bin",
+      "bins": 10504,
+      "cells": 780,
+      "size": 1158238,
+      "added": 22,
+      "swapped": 1
+    },
+    {
+      "id": "e2-4",
+      "group": "e2",
+      "file": "e2-4.bin",
+      "bins": 18705,
+      "cells": 1314,
+      "size": 3097910,
+      "added": 61,
+      "swapped": 5
+    },
+    {
+      "id": "e2-5",
+      "group": "e2",
+      "file": "e2-5.bin",
+      "bins": 13607,
+      "cells": 721,
+      "size": 1319705,
+      "added": 10,
+      "swapped": 1
+    },
+    {
+      "id": "e2-6",
+      "group": "e2",
+      "file": "e2-6.bin",
+      "bins": 14616,
+      "cells": 997,
+      "size": 1629251,
+      "added": 37,
+      "swapped": 2
+    },
+    {
+      "id": "e2-7",
+      "group": "e2",
+      "file": "e2-7.bin",
+      "bins": 16959,
+      "cells": 1031,
+      "size": 2386053,
+      "added": 79,
+      "swapped": 1
+    },
+    {
+      "id": "e2-8",
+      "group": "e2",
+      "file": "e2-8.bin",
+      "bins": 15087,
+      "cells": 915,
+      "size": 1781174,
+      "added": 70,
+      "swapped": 3
+    },
+    {
+      "id": "e2-9",
+      "group": "e2",
+      "file": "e2-9.bin",
+      "bins": 15870,
+      "cells": 918,
+      "size": 2128421,
+      "added": 82,
+      "swapped": 0
+    },
+    {
+      "id": "tma5-1",
+      "group": "tma5",
+      "file": "tma5-1.bin",
+      "bins": 15153,
+      "cells": 1134,
+      "size": 1310938,
+      "added": 56,
+      "swapped": 1
+    },
+    {
+      "id": "tma5-2",
+      "group": "tma5",
+      "file": "tma5-2.bin",
+      "bins": 10703,
+      "cells": 453,
+      "size": 460916,
+      "added": 20,
+      "swapped": 1
+    },
+    {
+      "id": "tma5-3",
+      "group": "tma5",
+      "file": "tma5-3.bin",
+      "bins": 9477,
+      "cells": 618,
+      "size": 839809,
+      "added": 47,
+      "swapped": 0
+    },
+    {
+      "id": "tma5-4",
+      "group": "tma5",
+      "file": "tma5-4.bin",
+      "bins": 9539,
+      "cells": 736,
+      "size": 817958,
+      "added": 41,
+      "swapped": 1
+    },
+    {
+      "id": "tma5-5",
+      "group": "tma5",
+      "file": "tma5-5.bin",
+      "bins": 11306,
+      "cells": 663,
+      "size": 800840,
+      "added": 36,
+      "swapped": 1
+    },
+    {
+      "id": "tma5-6",
+      "group": "tma5",
+      "file": "tma5-6.bin",
+      "bins": 14703,
+      "cells": 578,
+      "size": 829357,
+      "added": 30,
+      "swapped": 0
+    },
+    {
+      "id": "tma5-7",
+      "group": "tma5",
+      "file": "tma5-7.bin",
+      "bins": 7658,
+      "cells": 639,
+      "size": 756899,
+      "added": 22,
+      "swapped": 5
+    },
+    {
+      "id": "tma5-8",
+      "group": "tma5",
+      "file": "tma5-8.bin",
+      "bins": 14133,
+      "cells": 1367,
+      "size": 2170926,
+      "added": 53,
+      "swapped": 8
+    },
+    {
+      "id": "tma5-9",
+      "group": "tma5",
+      "file": "tma5-9.bin",
+      "bins": 8613,
+      "cells": 746,
+      "size": 760676,
+      "added": 19,
+      "swapped": 2
+    },
+    {
+      "id": "tma5-10",
+      "group": "tma5",
+      "file": "tma5-10.bin",
+      "bins": 10222,
+      "cells": 675,
+      "size": 900927,
+      "added": 37,
+      "swapped": 0
+    },
+    {
+      "id": "tma5-11",
+      "group": "tma5",
+      "file": "tma5-11.bin",
+      "bins": 12686,
+      "cells": 738,
+      "size": 1551144,
+      "added": 78,
+      "swapped": 6
+    },
+    {
+      "id": "tma5-12",
+      "group": "tma5",
+      "file": "tma5-12.bin",
+      "bins": 8384,
+      "cells": 725,
+      "size": 658497,
+      "added": 32,
+      "swapped": 3
+    },
+    {
+      "id": "crc-1",
+      "group": "crc",
+      "file": "crc-1.bin",
+      "bins": 7490,
+      "cells": 878,
+      "size": 3892129,
+      "added": 31,
+      "swapped": 4
+    },
+    {
+      "id": "crc-2",
+      "group": "crc",
+      "file": "crc-2.bin",
+      "bins": 7768,
+      "cells": 1019,
+      "size": 4600638,
+      "added": 86,
+      "swapped": 14
+    },
+    {
+      "id": "crc-3",
+      "group": "crc",
+      "file": "crc-3.bin",
+      "bins": 7666,
+      "cells": 606,
+      "size": 2219984,
+      "added": 30,
+      "swapped": 1
+    },
+    {
+      "id": "crc-4",
+      "group": "crc",
+      "file": "crc-4.bin",
+      "bins": 7480,
+      "cells": 944,
+      "size": 4543741,
+      "added": 74,
+      "swapped": 7
+    },
+    {
+      "id": "lung5k-1",
+      "group": "lung5k",
+      "file": "lung5k-1.bin",
+      "bins": 5234,
+      "cells": 212,
+      "size": 573469,
+      "added": 53,
+      "swapped": 0
+    },
+    {
+      "id": "lung5k-2",
+      "group": "lung5k",
+      "file": "lung5k-2.bin",
+      "bins": 4366,
+      "cells": 184,
+      "size": 388587,
+      "added": 12,
+      "swapped": 1
+    },
+    {
+      "id": "lung5k-3",
+      "group": "lung5k",
+      "file": "lung5k-3.bin",
+      "bins": 5795,
+      "cells": 299,
+      "size": 882862,
+      "added": 15,
+      "swapped": 1
+    },
+    {
+      "id": "lung5k-4",
+      "group": "lung5k",
+      "file": "lung5k-4.bin",
+      "bins": 5727,
+      "cells": 246,
+      "size": 723403,
+      "added": 36,
+      "swapped": 0
+    }
+  ]
+}
